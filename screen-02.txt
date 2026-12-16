@@ -1,0 +1,14 @@
+SAMPLE EVENT APP  |  Attendees
+Luca Esempio
+Product Manager, Connected Devices
+Red Cedar Automation (sample)
+Italy
+Sofia Proef
+VP Engineering
+Bluewater Sensors Sample Co
+Netherlands
+Ken Rei
+Head of Smart Factory
+Stonebridge Industrial (sample)
+Japan
+Sample screen. Fictional people and companies.

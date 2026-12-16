@@ -1,0 +1,3 @@
+# Optional. Only needed if you want the script to OCR images itself.
+# Also install the Tesseract program: https://tesseract-ocr.github.io/
+# pytesseract>=0.3

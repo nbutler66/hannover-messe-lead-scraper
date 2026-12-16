@@ -1,0 +1,14 @@
+SAMPLE EVENT APP  |  Attendees
+Anna Beispiel
+Head of IoT Platform
+Northfield Devices Sample Co
+Germany
+Jonas Muster
+Senior Firmware Engineer
+Lakeshore Controls (sample)
+Germany
+Priya Sample
+Director of Digital Products
+Harbor Point Instruments Sample Co
+India
+Sample screen. Fictional people and companies.
